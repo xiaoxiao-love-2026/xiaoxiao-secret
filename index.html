@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#090914">
+<title>给笑笑的一份秘密</title>
+<style>
+:root{--gold:#e8c98b;--pink:#f0b8d0;--ink:#090914}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(ellipse at 50% 0%,#29213e 0,#11101e 42%,#070710 100%);color:#f7f0e8;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;min-height:100vh;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.5;background-image:radial-gradient(1px 1px at 12% 18%,#fff 99%,transparent),radial-gradient(1px 1px at 78% 26%,#e8c98b 99%,transparent),radial-gradient(1px 1px at 42% 70%,#fff 99%,transparent),radial-gradient(2px 2px at 88% 82%,#fff 99%,transparent),radial-gradient(1px 1px at 23% 91%,#e8c98b 99%,transparent);background-size:260px 260px}
+.wrap{width:min(100%,520px);margin:auto;padding:22px 20px 60px;position:relative}
+.top{display:flex;justify-content:space-between;align-items:center;color:#b8a9c9;font-size:11px;letter-spacing:3px;padding:8px 2px}
+.seal{border:1px solid #79634b;color:var(--gold);padding:7px 10px;border-radius:30px;font-size:10px;letter-spacing:2px}
+.hero{min-height:83vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;position:relative}
+.orbit{width:190px;height:190px;border:1px solid #8d7456;border-radius:50%;display:grid;place-items:center;position:relative;margin-bottom:34px;box-shadow:0 0 60px #c79c5b18,inset 0 0 35px #c79c5b12}
+.orbit:before,.orbit:after{content:"";position:absolute;border:1px solid #6b5975;border-radius:50%;inset:14px;transform:rotate(35deg) scaleX(.55)}
+.orbit:after{transform:rotate(-35deg) scaleX(.55)}
+.moon{font-size:65px;filter:drop-shadow(0 0 20px #e8c98b88);animation:float 4s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-9px)}}
+.eyebrow{font-size:11px;letter-spacing:5px;color:var(--gold);margin-bottom:18px}
+h1{font-weight:400;letter-spacing:5px;font-size:clamp(27px,7vw,36px);line-height:1.5;margin:0}
+.sub{color:#bdb1c6;font-size:13px;letter-spacing:2px;line-height:2;margin:16px 0 30px}
+button{font:inherit;cursor:pointer}
+.primary{background:linear-gradient(120deg,#e8c98b,#b88c61);border:0;color:#17111a;border-radius:999px;padding:14px 27px;letter-spacing:2px;font-size:13px;box-shadow:0 8px 30px #c49a5b30;transition:.25s}
+.primary:active{transform:scale(.97)}
+.hint{font-size:10px;color:#81778d;margin-top:15px;letter-spacing:2px}
+section{margin:22px 0;padding:25px 21px;border:1px solid #65536d88;border-radius:18px;background:linear-gradient(145deg,#ffffff09,#ffffff03);backdrop-filter:blur(8px)}
+.section-label{color:var(--gold);font-size:10px;letter-spacing:4px;margin-bottom:14px}
+h2{font-weight:400;font-size:22px;letter-spacing:2px;margin:0 0 13px}
+p{color:#c9bfd0;font-size:14px;line-height:2;margin:8px 0}
+.card{border:1px solid #806b5488;border-radius:14px;padding:19px;background:#09091480}
+.envelope{width:100%;border:1px solid #8d7456;border-radius:13px;padding:25px 15px;background:linear-gradient(145deg,#251c30,#131321);color:#f4dfbd;letter-spacing:3px;font-size:14px}
+.envelope .icon{font-size:34px;display:block;margin-bottom:12px}
+.hidden{display:none}
+.reveal{animation:rise .7s ease both}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.choices{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:17px}
+.choice{background:#171423;border:1px solid #66536c;color:#e8dce9;padding:13px 8px;border-radius:12px;font-size:12px}
+.choice:active{background:#3a2a40}
+.result{margin-top:14px;padding:15px;border-left:2px solid var(--gold);background:#ffffff08;color:#e9d8e5;font-size:13px;line-height:1.9;min-height:50px}
+.promise{font-size:18px;color:#f2d7ad;line-height:2;letter-spacing:2px;text-align:center;padding:12px 0}
+.footer{text-align:center;color:#82768b;font-size:10px;letter-spacing:3px;padding:35px 0 10px}
+.heart{position:fixed;bottom:-30px;color:#eab4cc;pointer-events:none;animation:up 4s linear forwards;z-index:5}
+@keyframes up{to{transform:translateY(-110vh) rotate(35deg);opacity:0}}
+.music{background:transparent;border:1px solid #76627a;color:#d9c6dc;border-radius:30px;padding:8px 12px;font-size:11px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top"><span>THE SECRET GIFT</span><span class="seal">仅此一份 · TO 笑笑</span></div>
+  <main class="hero">
+    <div class="orbit"><div class="moon">✦</div></div>
+    <div class="eyebrow">A LITTLE SURPRISE FOR YOU</div>
+    <h1>笑笑，欢迎来到<br>只属于你的秘密</h1>
+    <div class="sub">今晚的星光，替我藏了一句话。<br>准备好，收下这份小小的偏爱了吗？</div>
+    <button class="primary" onclick="document.querySelector('#secret').scrollIntoView({behavior:'smooth'})">开启你的专属惊喜　✧</button>
+    <div class="hint">慢慢往下看，每一页都有一点心意</div>
+  </main>
+
+  <section id="secret">
+    <div class="section-label">01 / THE LETTER</div>
+    <h2>一封只写给你的信</h2>
+    <p>有些话平时说出来会有点害羞，所以我把它们悄悄放在这里。</p>
+    <button class="envelope" id="letterBtn" onclick="openLetter()"><span class="icon">✉</span>轻轻点开这封信</button>
+    <div id="letter" class="card hidden" style="margin-top:14px">
+      <p>亲爱的笑笑：</p>
+      <p>如果今天有一点累，就先把烦恼放一放吧。你不用时时刻刻都很完美，也不用总是坚强。在我这里，你可以做最真实、最自在的自己。</p>
+      <p>谢谢你出现在我的生活里。那些看起来平凡的日子，因为有你，也变得值得期待。</p>
+      <p style="text-align:right;color:#e8c98b">—— 一个很珍惜你的人</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="section-label">02 / LITTLE MAGIC</div>
+    <h2>抽一份今日专属偏爱</h2>
+    <p>凭直觉选一颗星星，看看它想对你说什么。</p>
+    <div class="choices">
+      <button class="choice" onclick="pick(0)">✧ 月光</button>
+      <button class="choice" onclick="pick(1)">☾ 星河</button>
+      <button class="choice" onclick="pick(2)">❋ 流星</button>
+      <button class="choice" onclick="pick(3)">♡ 心愿</button>
+    </div>
+    <div class="result" id="fortune">你选中的那颗星星，会替我告诉你一句悄悄话。</div>
+  </section>
+
+  <section>
+    <div class="section-label">03 / A SMALL PROMISE</div>
+    <h2>关于以后</h2>
+    <p>我不能保证每一天都像电影一样浪漫，但我愿意认真对待每一个普通的日子。</p>
+    <div class="promise">想和你分享晚风、晚餐<br>还有往后很多很多个明天。</div>
+  </section>
+
+  <section style="text-align:center">
+    <div class="section-label">04 / THE MOST IMPORTANT WORDS</div>
+    <h2>最后，还有一句话</h2>
+    <p>如果你已经看到这里，请收下我藏在这份礼物里的答案。</p>
+    <button class="primary" onclick="finalReveal()">揭晓最后的秘密　♡</button>
+    <div id="final" class="hidden reveal" style="padding-top:23px">
+      <div style="font-size:35px;color:#e8c98b">✦ ♡ ✦</div>
+      <div class="promise" style="font-size:23px">笑笑，<br>你是我最珍贵的礼物。</div>
+      <p>愿你被温柔以待，也愿我能成为让你安心和快乐的人。</p>
+      <button class="music" onclick="celebrate()">再收下一场星光 ✨</button>
+    </div>
+  </section>
+  <div class="footer">MADE WITH LOVE · JUST FOR 笑笑</div>
+</div>
+<script>
+const lines=[
+"愿你今天遇到的每一件小事，都刚好让你开心。记得，你值得所有温柔。",
+"如果快乐有形状，我希望它像你笑起来的样子。",
+"世界很大，日子很长。希望每次回头，你都能感受到有人在认真珍惜你。",
+"这颗星星替我许愿：笑笑要一直闪闪发光，做自己喜欢的模样。"
+];
+function openLetter(){document.getElementById('letter').classList.remove('hidden');document.getElementById('letter').classList.add('reveal');document.getElementById('letterBtn').innerHTML='<span class="icon">♡</span>信已经为你打开';}
+function pick(i){const r=document.getElementById('fortune');r.textContent=lines[i];r.classList.remove('reveal');void r.offsetWidth;r.classList.add('reveal');}
+function finalReveal(){const f=document.getElementById('final');f.classList.remove('hidden');f.scrollIntoView({behavior:'smooth',block:'center'});burst(22);}
+function burst(n){for(let i=0;i<n;i++){setTimeout(()=>{const e=document.createElement('div');e.className='heart';e.textContent=['♡','✦','♥'][Math.floor(Math.random()*3)];e.style.left=Math.random()*100+'vw';e.style.fontSize=(14+Math.random()*22)+'px';e.style.animationDuration=(3+Math.random()*3)+'s';document.body.appendChild(e);setTimeout(()=>e.remove(),6500)},i*75)}}
+function celebrate(){burst(42);}
+</script>
+</body>
+</html>
