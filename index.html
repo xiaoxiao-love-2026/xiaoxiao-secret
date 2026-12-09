@@ -1,123 +1,310 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-<meta charset="utf-8">
+<meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#090914">
-<title>给笑笑的一份秘密</title>
+<meta name="theme-color" content="#071b18">
+<title>给茹茹的圣诞奇迹</title>
 <style>
-:root{--gold:#e8c98b;--pink:#f0b8d0;--ink:#090914}
-*{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;background:radial-gradient(ellipse at 50% 0%,#29213e 0,#11101e 42%,#070710 100%);color:#f7f0e8;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;min-height:100vh;overflow-x:hidden}
-body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.5;background-image:radial-gradient(1px 1px at 12% 18%,#fff 99%,transparent),radial-gradient(1px 1px at 78% 26%,#e8c98b 99%,transparent),radial-gradient(1px 1px at 42% 70%,#fff 99%,transparent),radial-gradient(2px 2px at 88% 82%,#fff 99%,transparent),radial-gradient(1px 1px at 23% 91%,#e8c98b 99%,transparent);background-size:260px 260px}
-.wrap{width:min(100%,520px);margin:auto;padding:22px 20px 60px;position:relative}
-.top{display:flex;justify-content:space-between;align-items:center;color:#b8a9c9;font-size:11px;letter-spacing:3px;padding:8px 2px}
-.seal{border:1px solid #79634b;color:var(--gold);padding:7px 10px;border-radius:30px;font-size:10px;letter-spacing:2px}
-.hero{min-height:83vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;position:relative}
-.orbit{width:190px;height:190px;border:1px solid #8d7456;border-radius:50%;display:grid;place-items:center;position:relative;margin-bottom:34px;box-shadow:0 0 60px #c79c5b18,inset 0 0 35px #c79c5b12}
-.orbit:before,.orbit:after{content:"";position:absolute;border:1px solid #6b5975;border-radius:50%;inset:14px;transform:rotate(35deg) scaleX(.55)}
-.orbit:after{transform:rotate(-35deg) scaleX(.55)}
-.moon{font-size:65px;filter:drop-shadow(0 0 20px #e8c98b88);animation:float 4s ease-in-out infinite}
-@keyframes float{50%{transform:translateY(-9px)}}
-.eyebrow{font-size:11px;letter-spacing:5px;color:var(--gold);margin-bottom:18px}
-h1{font-weight:400;letter-spacing:5px;font-size:clamp(27px,7vw,36px);line-height:1.5;margin:0}
-.sub{color:#bdb1c6;font-size:13px;letter-spacing:2px;line-height:2;margin:16px 0 30px}
-button{font:inherit;cursor:pointer}
-.primary{background:linear-gradient(120deg,#e8c98b,#b88c61);border:0;color:#17111a;border-radius:999px;padding:14px 27px;letter-spacing:2px;font-size:13px;box-shadow:0 8px 30px #c49a5b30;transition:.25s}
-.primary:active{transform:scale(.97)}
-.hint{font-size:10px;color:#81778d;margin-top:15px;letter-spacing:2px}
-section{margin:22px 0;padding:25px 21px;border:1px solid #65536d88;border-radius:18px;background:linear-gradient(145deg,#ffffff09,#ffffff03);backdrop-filter:blur(8px)}
-.section-label{color:var(--gold);font-size:10px;letter-spacing:4px;margin-bottom:14px}
-h2{font-weight:400;font-size:22px;letter-spacing:2px;margin:0 0 13px}
-p{color:#c9bfd0;font-size:14px;line-height:2;margin:8px 0}
-.card{border:1px solid #806b5488;border-radius:14px;padding:19px;background:#09091480}
-.envelope{width:100%;border:1px solid #8d7456;border-radius:13px;padding:25px 15px;background:linear-gradient(145deg,#251c30,#131321);color:#f4dfbd;letter-spacing:3px;font-size:14px}
-.envelope .icon{font-size:34px;display:block;margin-bottom:12px}
-.hidden{display:none}
-.reveal{animation:rise .7s ease both}
-@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
-.choices{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:17px}
-.choice{background:#171423;border:1px solid #66536c;color:#e8dce9;padding:13px 8px;border-radius:12px;font-size:12px}
-.choice:active{background:#3a2a40}
-.result{margin-top:14px;padding:15px;border-left:2px solid var(--gold);background:#ffffff08;color:#e9d8e5;font-size:13px;line-height:1.9;min-height:50px}
-.promise{font-size:18px;color:#f2d7ad;line-height:2;letter-spacing:2px;text-align:center;padding:12px 0}
-.footer{text-align:center;color:#82768b;font-size:10px;letter-spacing:3px;padding:35px 0 10px}
-.heart{position:fixed;bottom:-30px;color:#eab4cc;pointer-events:none;animation:up 4s linear forwards;z-index:5}
-@keyframes up{to{transform:translateY(-110vh) rotate(35deg);opacity:0}}
-.music{background:transparent;border:1px solid #76627a;color:#d9c6dc;border-radius:30px;padding:8px 12px;font-size:11px}
+:root{--gold:#e8c879;--cream:#fff4dc;--green:#0d3028;--red:#9d2635}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 15% 8%,#3b6650 0,transparent 30%),radial-gradient(ellipse at 88% 18%,#56313b 0,transparent 27%),radial-gradient(ellipse at 50% 62%,#174b40 0,transparent 48%),linear-gradient(155deg,#071b19 0%,#102d2a 38%,#1c292b 68%,#080f17 100%);color:var(--cream);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;overflow-x:hidden}
+#snow{position:fixed;inset:0;pointer-events:none;z-index:5}
+.wrap{max-width:760px;margin:auto;padding:22px 18px 70px;position:relative;z-index:2}.wrap:before{content:'';position:fixed;inset:0;pointer-events:none;z-index:-1;background:radial-gradient(ellipse at 50% 40%,transparent 25%,#02090b88 100%)}
+.hero{min-height:88vh;isolation:isolate;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;position:relative}
+.eyebrow{letter-spacing:5px;color:var(--gold);font-size:11px;margin-bottom:20px}
+h1{font-family:Georgia,serif;font-weight:500;font-size:clamp(42px,12vw,76px);line-height:1.08;margin:0;color:#f7e8bd;text-shadow:0 0 30px #d9b96a55}
+.subtitle{color:#d7c9a6;letter-spacing:3px;font-size:13px;margin:20px 0 30px}
+.globe{width:210px;height:190px;border:1px solid #e8d39b88;border-radius:50%;margin:12px auto 26px;position:relative;background:radial-gradient(circle at 35% 25%,#ffffff35,transparent 30%),linear-gradient(145deg,#c2e7dc22,#d5b86a10);box-shadow:inset 0 0 30px #fff2,0 0 55px #d4b76b22;display:grid;place-items:center;overflow:hidden}
+.globe:before{content:"";position:absolute;bottom:0;width:100%;height:44%;background:#f6f0dd;border-radius:50% 50% 0 0;opacity:.9}
+.tree{font-size:92px;z-index:1;filter:drop-shadow(0 5px 5px #10251d)}
+.globe .spark{position:absolute;z-index:2;color:#fff5cf;animation:twinkle 2s infinite alternate}
+@keyframes twinkle{to{opacity:.25;transform:scale(.7)}}
+.goldline{width:70px;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:20px auto}
+.btn{border:1px solid #d8bc78;background:linear-gradient(135deg,#c9a75c,#8e6b34);color:#18231d;border-radius:30px;padding:13px 23px;font-weight:700;font-size:14px;cursor:pointer;box-shadow:0 6px 22px #0004;transition:.2s}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.1)}.btn.ghost{background:#ffffff0b;color:var(--cream);border-color:#d8bc7866}
+section{padding:54px 0 20px;text-align:center}
+.page{display:none;min-height:78vh;animation:pageIn .55s ease both}
+.page.active{display:block}
+header.page.active{display:flex}
+@keyframes pageIn{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+.page-nav{display:flex;align-items:center;justify-content:center;gap:14px;margin:34px auto 10px;flex-wrap:wrap}
+.page-nav .btn{min-width:150px}
+.page-count{width:100%;font-size:11px;letter-spacing:2px;color:#c8b783;margin-top:5px}
+.page-dots{display:flex;justify-content:center;gap:7px;margin:0 auto 4px}
+.page-dots span{width:6px;height:6px;border-radius:50%;background:#ffffff35;transition:.25s}
+.page-dots span.on{background:var(--gold);box-shadow:0 0 10px #e8c879}
+.kicker{font-size:11px;letter-spacing:4px;color:var(--gold);margin-bottom:12px}
+h2{font-family:Georgia,serif;font-size:32px;font-weight:500;color:#f5e4b8;margin:0 0 12px}
+.lead{color:#c8c4b1;font-size:14px;line-height:1.9;max-width:520px;margin:0 auto 25px}
+.panel{border:1px solid #e4cb8866;background:linear-gradient(145deg,#fff4d51b,#ffffff07 48%,#d8bc780d);backdrop-filter:blur(12px);border-radius:22px;padding:22px;margin:18px auto;max-width:560px;box-shadow:0 15px 45px #0003}
+.gifts{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;max-width:570px;margin:25px auto}
+.gift{background:linear-gradient(145deg,#fff4d51b,#ffffff06);border:1px solid #e8d39b77;border-radius:17px;padding:18px 8px;cursor:pointer;min-height:130px;transition:.25s}
+.gift:hover{transform:translateY(-5px);background:#ffffff16}.gift .emoji{font-size:38px;display:block;margin-bottom:10px}.gift small{color:#dfc98e;font-size:12px}
+.reveal{display:none;margin-top:18px;padding:18px;border-radius:15px;background:#d8bc7812;color:#f5e6c4;line-height:1.9}
+.reveal.show{display:block;animation:appear .45s ease}@keyframes appear{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.choices{display:grid;gap:10px;max-width:500px;margin:18px auto}.choice{padding:13px;border:1px solid #d8bc7855;border-radius:14px;background:#ffffff09;color:#f5e8c8;cursor:pointer}.choice:active,.choice.selected{background:#b18b4b55;border-color:var(--gold)}
+.progress{height:5px;background:#ffffff18;border-radius:8px;overflow:hidden;margin:18px 0}.progress span{display:block;height:100%;width:0;background:var(--gold);transition:.4s}
+.treebox{font-size:60px;cursor:pointer;display:inline-block;transition:.2s;filter:drop-shadow(0 0 15px #e8c87955)}.treebox.lit{filter:drop-shadow(0 0 22px #ffe8a0)}
+.letter{font-family:"Songti SC",serif;text-align:left;line-height:2;color:#eee0bd;white-space:pre-line}
+.seal{font-size:34px;margin-top:12px}
+footer{text-align:center;padding:60px 10px 25px;color:#a9a58f;font-size:12px;line-height:2}
+#toast{position:fixed;left:50%;bottom:25px;transform:translate(-50%,20px);opacity:0;background:#f0dfb7;color:#17251e;padding:11px 18px;border-radius:30px;z-index:20;font-size:13px;transition:.3s;pointer-events:none}#toast.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:430px){.gifts{gap:8px}.gift{padding:15px 4px}.gift .emoji{font-size:32px}.wrap{padding-left:15px;padding-right:15px}}
+
+.final-magic{padding:64px 0 35px;position:relative}
+.magic-stage{width:100%;aspect-ratio:16/9;height:auto;max-height: min(68vh,650px);position:relative;overflow:hidden;border:1px solid #b9d9ca33;border-radius:20px;background:radial-gradient(ellipse at 50% 46%,#1b3345 0,#0b1425 48%,#050914 100%);box-shadow:inset 0 0 70px #5f87a533,0 18px 60px #0007}
+.magic-stage:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,#080e1b 100%);z-index:1;pointer-events:none}
+#magicTree{width:100%;height:100%;display:block}
+.magic-caption{position:absolute;right:6%;top:43%;z-index:2;text-align:center;color:#f4e9d5;text-shadow:0 0 16px #e5c8ff99;pointer-events:none}
+.magic-caption span{display:block;font-family:Georgia,serif;font-style:italic;font-size:clamp(21px,5vw,34px);letter-spacing:1px}
+.magic-caption small{display:block;font-size:8px;letter-spacing:2px;color:#c9d9d4;margin-top:10px}
+.magic-note{color:#d9c99e;font-size:13px;letter-spacing:1px;margin-top:22px}
+.magic-orientation-tip{display:flex;align-items:center;justify-content:center;gap:9px;margin:18px auto 12px;padding:10px 14px;max-width:460px;border:1px solid #d9c17a55;border-radius:999px;background:#d9c17a12;color:#f0dca8;font-size:12px;letter-spacing:.6px}
+.rotate-phone{display:inline-block;font-size:19px;animation:phoneTurn 2.4s ease-in-out infinite}
+@keyframes phoneTurn{0%,35%,100%{transform:rotate(0)}65%,85%{transform:rotate(90deg)}}
+@media(max-width:520px){.magic-caption{right:3%;top:40%}.magic-caption small{font-size:7px;letter-spacing:1px}.magic-stage{aspect-ratio:16/9;max-height:none;border-radius:13px}}
+@media (orientation:landscape) and (max-height:600px){.final-magic{padding:12px 0 16px}.final-magic h2{font-size:clamp(18px,4vw,27px);margin:4px 0}.final-magic .lead{margin:4px 0 10px}.magic-orientation-tip{margin:7px auto;padding:6px 12px}.magic-stage{width:min(94vw,1100px);margin:auto;max-height:68vh}.magic-note{margin-top:8px;font-size:11px}.magic-caption{top:42%;right:7%}}
+
+
+.music-control{margin:18px auto 22px;display:flex;justify-content:center;align-items:center;gap:10px;flex-wrap:wrap}
+.music-control .btn{min-width:190px}
+.music-hint{font-size:12px;color:#d7c99f;line-height:1.7}
 </style>
 </head>
 <body>
+<canvas id="snow"></canvas>
 <div class="wrap">
-  <div class="top"><span>THE SECRET GIFT</span><span class="seal">仅此一份 · TO 笑笑</span></div>
-  <main class="hero">
-    <div class="orbit"><div class="moon">✦</div></div>
-    <div class="eyebrow">A LITTLE SURPRISE FOR YOU</div>
-    <h1>笑笑，欢迎来到<br>只属于你的秘密</h1>
-    <div class="sub">今晚的星光，替我藏了一句话。<br>准备好，收下这份小小的偏爱了吗？</div>
-    <button class="primary" onclick="document.querySelector('#secret').scrollIntoView({behavior:'smooth'})">开启你的专属惊喜　✧</button>
-    <div class="hint">慢慢往下看，每一页都有一点心意</div>
-  </main>
+<header class="hero">
+  <div class="eyebrow">A CHRISTMAS SURPRISE · 2026</div>
+  <div class="globe"><span class="spark" style="top:28px;left:38px">✦</span><span class="spark" style="top:55px;right:30px;animation-delay:.7s">✧</span><span class="tree">🎄</span><span class="spark" style="bottom:43px;right:48px;animation-delay:1.2s">✦</span></div>
+  <h1>致茹茹的<br>圣诞奇迹</h1>
+  <p class="subtitle">这个冬天，想把所有温柔都送给你</p>
+  <button class="btn" onclick="nextPage()">开启专属惊喜 ✨</button>
+  <div class="goldline"></div><div style="font-size:12px;color:#b8b49f">慢慢往下探索，每一份惊喜都只属于你</div>
+</header>
 
-  <section id="secret">
-    <div class="section-label">01 / THE LETTER</div>
-    <h2>一封只写给你的信</h2>
-    <p>有些话平时说出来会有点害羞，所以我把它们悄悄放在这里。</p>
-    <button class="envelope" id="letterBtn" onclick="openLetter()"><span class="icon">✉</span>轻轻点开这封信</button>
-    <div id="letter" class="card hidden" style="margin-top:14px">
-      <p>亲爱的笑笑：</p>
-      <p>如果今天有一点累，就先把烦恼放一放吧。你不用时时刻刻都很完美，也不用总是坚强。在我这里，你可以做最真实、最自在的自己。</p>
-      <p>谢谢你出现在我的生活里。那些看起来平凡的日子，因为有你，也变得值得期待。</p>
-      <p style="text-align:right;color:#e8c98b">—— 一个很珍惜你的人</p>
+<section id="surprise">
+  <div class="kicker">01 · LITTLE SURPRISES</div><h2>拆开你的圣诞礼物</h2>
+  <p class="lead">我准备了三份小礼物。点开它们，看看圣诞老人偷偷放进了什么。</p>
+  <div class="gifts">
+    <button class="gift" onclick="openGift(0)"><span class="emoji">🎁</span><small>第一份礼物</small></button>
+    <button class="gift" onclick="openGift(1)"><span class="emoji">💌</span><small>第二份礼物</small></button>
+    <button class="gift" onclick="openGift(2)"><span class="emoji">🌟</span><small>第三份礼物</small></button>
+  </div>
+  <div class="panel reveal" id="giftReveal"></div>
+</section>
+
+<section>
+  <div class="kicker">02 · CHRISTMAS WISH</div><h2>许一个圣诞愿望</h2>
+  <p class="lead">闭上眼睛，在心里许下一个愿望，再点亮这棵圣诞树。</p>
+  <div class="treebox" id="tree" onclick="lightTree()">🎄</div>
+  <p id="treeText" style="color:#d7c58f;font-size:13px;margin-top:12px">轻轻点一下，让愿望发光</p>
+</section>
+
+<section>
+  <div class="kicker">03 · HOW WELL I KNOW YOU</div><h2>我们的默契小测试</h2>
+  <p class="lead">选出你最喜欢的答案，看看我有没有认真记住你的可爱。</p>
+  <div class="panel">
+    <div id="quizQuestion" style="font-size:17px;line-height:1.7">如果现在可以马上去一个地方，你最想？</div>
+    <div class="choices" id="quizChoices">
+      <button class="choice" onclick="answer(0)">❄️ 有雪的童话小镇</button>
+      <button class="choice" onclick="answer(1)">🌃 有灯光的浪漫街道</button>
+      <button class="choice" onclick="answer(2)">🏡 两个人窝在温暖的小家</button>
     </div>
-  </section>
+    <div class="progress"><span id="progress"></span></div>
+    <div id="quizResult" style="color:#e7d39d;font-size:13px;min-height:22px">选一个答案开始吧</div>
+    <button class="btn ghost" style="margin-top:12px" onclick="resetQuiz()">再玩一次</button>
+  </div>
+</section>
 
-  <section>
-    <div class="section-label">02 / LITTLE MAGIC</div>
-    <h2>抽一份今日专属偏爱</h2>
-    <p>凭直觉选一颗星星，看看它想对你说什么。</p>
-    <div class="choices">
-      <button class="choice" onclick="pick(0)">✧ 月光</button>
-      <button class="choice" onclick="pick(1)">☾ 星河</button>
-      <button class="choice" onclick="pick(2)">❋ 流星</button>
-      <button class="choice" onclick="pick(3)">♡ 心愿</button>
-    </div>
-    <div class="result" id="fortune">你选中的那颗星星，会替我告诉你一句悄悄话。</div>
-  </section>
+<section>
+  <div class="kicker">04 · A LETTER FOR YOU</div><h2>藏在雪夜里的信</h2>
+  <p class="lead">有些话想认真告诉你，不用急着看完。</p>
+  <div class="panel">
+    <div class="letter" id="letter">亲爱的茹茹：
 
-  <section>
-    <div class="section-label">03 / A SMALL PROMISE</div>
-    <h2>关于以后</h2>
-    <p>我不能保证每一天都像电影一样浪漫，但我愿意认真对待每一个普通的日子。</p>
-    <div class="promise">想和你分享晚风、晚餐<br>还有往后很多很多个明天。</div>
-  </section>
+圣诞快乐。🎄
 
-  <section style="text-align:center">
-    <div class="section-label">04 / THE MOST IMPORTANT WORDS</div>
-    <h2>最后，还有一句话</h2>
-    <p>如果你已经看到这里，请收下我藏在这份礼物里的答案。</p>
-    <button class="primary" onclick="finalReveal()">揭晓最后的秘密　♡</button>
-    <div id="final" class="hidden reveal" style="padding-top:23px">
-      <div style="font-size:35px;color:#e8c98b">✦ ♡ ✦</div>
-      <div class="promise" style="font-size:23px">笑笑，<br>你是我最珍贵的礼物。</div>
-      <p>愿你被温柔以待，也愿我能成为让你安心和快乐的人。</p>
-      <button class="music" onclick="celebrate()">再收下一场星光 ✨</button>
-    </div>
-  </section>
-  <div class="footer">MADE WITH LOVE · JUST FOR 笑笑</div>
+今年的冬天，因为有你，好像变得没有那么冷了。
+我想把冬日的第一场雪、街角温暖的灯光，还有所有浪漫的小事，都分享给你。
+
+谢谢你出现在我的生活里。希望以后每一个平凡的日子，我们都能一起创造值得珍藏的小惊喜。
+
+愿你被爱包围，愿你的每一个愿望都慢慢实现。
+而我想做的，是在未来的很多个冬天里，都陪在你身边。
+
+圣诞快乐，我最珍贵的女孩。
+
+                        —— 永远偏爱你的人 ❤️</div>
+    <button class="btn" style="margin-top:20px" onclick="showToast('这封信的拥抱，已经送达 ❤️')">收下这封信</button>
+  </div>
+</section>
+
+<section>
+  <div class="kicker">05 · ONE LAST THING</div><h2>最后一个小问题</h2>
+  <p class="lead">如果此刻我就在你身边，你想先做什么？</p>
+  <div class="choices" style="max-width:500px">
+    <button class="choice" onclick="finalChoice('给你一个大大的拥抱')">🤍 给你一个大大的拥抱</button>
+    <button class="choice" onclick="finalChoice('牵着手去看圣诞灯')">✨ 牵着手去看圣诞灯</button>
+    <button class="choice" onclick="finalChoice('一起吃热乎乎的甜点')">🍰 一起吃热乎乎的甜点</button>
+  </div>
+  <div class="panel reveal" id="finalReveal"></div>
+</section>
+
+<section class="final-magic" id="finalMagic">
+  <div class="kicker">06 · THE CHRISTMAS MAGIC</div>
+  <h2>把整个冬天的浪漫，送给你</h2>
+  <p class="lead">看，星光正在汇聚成一棵只属于你的圣诞树。</p>
+  <div class="magic-orientation-tip"><span class="rotate-phone">▱</span> 小提醒：建议将手机横过来观看，画面会更完整、更震撼哦</div>
+  <div class="music-control">
+    <button class="btn" id="musicToggle" type="button" onclick="toggleFinalMusic()">♫ 播放专属音乐</button>
+    <span class="music-hint">《Good Things》高潮片段 · 约30秒</span>
+  </div>
+  <audio id="finalMusic" preload="auto" src="good_things_highlight_3m34_to_4m04.mp3"></audio>
+  <div class="magic-stage">
+    <canvas id="magicTree" aria-label="闪光粒子汇聚成圣诞树的动画"></canvas>
+    <div class="magic-caption"><span>Merry Christmas</span><small>FOR 茹茹 · WITH ALL MY LOVE</small></div>
+  </div>
+  <p class="magic-note">愿你的每一个圣诞，都有爱与星光相伴。 ✨</p>
+<footer>
+  <div style="font-size:25px;color:#e5c77d">Merry Christmas</div>
+  <div>愿这个冬天的每一片雪花，都替我说一句：我喜欢你。</div>
+  <div style="margin-top:18px;letter-spacing:2px">MADE WITH LOVE · ONLY FOR 茹茹</div>
+</footer>
+</section>
+
+
 </div>
+<div id="toast"></div>
 <script>
-const lines=[
-"愿你今天遇到的每一件小事，都刚好让你开心。记得，你值得所有温柔。",
-"如果快乐有形状，我希望它像你笑起来的样子。",
-"世界很大，日子很长。希望每次回头，你都能感受到有人在认真珍惜你。",
-"这颗星星替我许愿：笑笑要一直闪闪发光，做自己喜欢的模样。"
+
+// One-screen-at-a-time chapters with button navigation.
+const pageElements=[document.querySelector('.hero'),...document.querySelectorAll('.wrap > section')];
+let currentPage=0;
+pageElements.forEach((page,index)=>{
+  page.classList.add('page');
+  if(index===0) page.classList.add('active');
+  const nav=document.createElement('div');
+  nav.className='page-nav';
+  const dots=document.createElement('div');
+  dots.className='page-dots';
+  dots.innerHTML=pageElements.map((_,i)=>`<span class="${i===index?'on':''}"></span>`).join('');
+  if(index>0){
+    const prev=document.createElement('button');
+    prev.className='btn ghost'; prev.textContent='← 上一页';
+    prev.onclick=()=>goPage(index-1); nav.appendChild(prev);
+  }
+  const next=document.createElement('button');
+  next.className='btn'; next.textContent=index===pageElements.length-1?'再看一次 ✨':'下一页 ✨';
+  next.onclick=()=>index===pageElements.length-1?goPage(0):goPage(index+1);
+  nav.appendChild(next); nav.appendChild(dots);
+  const count=document.createElement('div');
+  count.className='page-count'; count.textContent=`CHAPTER ${String(index+1).padStart(2,'0')} / ${String(pageElements.length).padStart(2,'0')}`;
+  nav.appendChild(count); page.appendChild(nav);
+});
+function goPage(index){
+  if(index<0||index>=pageElements.length)return;
+  pageElements[currentPage].classList.remove('active');
+  currentPage=index;
+  void pageElements[currentPage].offsetWidth;
+  pageElements[currentPage].classList.add('active');
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+function nextPage(){goPage(Math.min(currentPage+1,pageElements.length-1))}
+const finalMusic=document.getElementById('finalMusic');
+const musicToggle=document.getElementById('musicToggle');
+function toggleFinalMusic(){
+  if(finalMusic.paused){
+    finalMusic.play().then(()=>{musicToggle.textContent='Ⅱ 暂停音乐'}).catch(()=>{showToast('请再点一次播放音乐，或检查手机静音设置')});
+  }else{
+    finalMusic.pause(); musicToggle.textContent='♫ 继续播放音乐';
+  }
+}
+finalMusic.addEventListener('ended',()=>{musicToggle.textContent='♫ 再听一次'});
+
+
+const messages=[
+  '🎟️ 第一份礼物：一张「愿望兑换券」！可以兑换一次由我安排的约会，目的地由你决定。',
+  '💌 第二份礼物：一封看不见尽头的情书。谢谢你让我的世界，多了好多值得期待的事情。',
+  '🌟 第三份礼物：一颗专属星星。无论你在哪里，都希望你抬头时，记得有人一直在为你加油。'
 ];
-function openLetter(){document.getElementById('letter').classList.remove('hidden');document.getElementById('letter').classList.add('reveal');document.getElementById('letterBtn').innerHTML='<span class="icon">♡</span>信已经为你打开';}
-function pick(i){const r=document.getElementById('fortune');r.textContent=lines[i];r.classList.remove('reveal');void r.offsetWidth;r.classList.add('reveal');}
-function finalReveal(){const f=document.getElementById('final');f.classList.remove('hidden');f.scrollIntoView({behavior:'smooth',block:'center'});burst(22);}
-function burst(n){for(let i=0;i<n;i++){setTimeout(()=>{const e=document.createElement('div');e.className='heart';e.textContent=['♡','✦','♥'][Math.floor(Math.random()*3)];e.style.left=Math.random()*100+'vw';e.style.fontSize=(14+Math.random()*22)+'px';e.style.animationDuration=(3+Math.random()*3)+'s';document.body.appendChild(e);setTimeout(()=>e.remove(),6500)},i*75)}}
-function celebrate(){burst(42);}
+function openGift(i){const el=document.getElementById('giftReveal');el.innerHTML=messages[i];el.classList.add('show');showToast('叮！你拆开了一份礼物 🎁')}
+function lightTree(){const t=document.getElementById('tree');t.classList.toggle('lit');document.getElementById('treeText').textContent=t.classList.contains('lit')?'✨ 愿你的愿望都闪闪发光！':'轻轻点一下，让愿望发光';if(t.classList.contains('lit'))showToast('圣诞愿望已点亮 ✨')}
+let q=0;const questions=[
+ ['如果现在可以马上去一个地方，你最想？',['❄️ 有雪的童话小镇','🌃 有灯光的浪漫街道','🏡 两个人窝在温暖的小家']],
+ ['收到圣诞礼物时，你最期待？',['🎁 一份精心准备的惊喜','💌 一封真心写下的信','🧸 一个温暖又实用的小礼物']],
+ ['你觉得最浪漫的瞬间是？',['🌙 一起看夜空','☕ 冬天分享一杯热饮','🤍 什么也不做，只要待在一起']]
+];
+function answer(i){const r=document.getElementById('quizResult');document.querySelectorAll('.choice').forEach((b,n)=>b.classList.toggle('selected',n===i));q++;document.getElementById('progress').style.width=(q/3*100)+'%';if(q<3){r.textContent='记下啦！再来下一题 💫';setTimeout(()=>{document.getElementById('quizQuestion').textContent=questions[q][0];document.getElementById('quizChoices').innerHTML=questions[q][1].map((v,n)=>`<button class="choice" onclick="answer(${n})">${v}</button>`).join('')},500)}else{document.getElementById('quizQuestion').textContent='默契测试完成！';document.getElementById('quizChoices').innerHTML='';r.textContent='不管答案是什么，我都想继续了解你。因为关于你的每一件小事，我都很在意。 ❤️'}}
+function resetQuiz(){q=0;document.getElementById('quizQuestion').textContent=questions[0][0];document.getElementById('quizChoices').innerHTML=questions[0][1].map((v,n)=>`<button class="choice" onclick="answer(${n})">${v}</button>`).join('');document.getElementById('progress').style.width='0';document.getElementById('quizResult').textContent='选一个答案开始吧'}
+function finalChoice(s){const e=document.getElementById('finalReveal');e.innerHTML='那就说好了：'+s+'。<br>这个愿望，我想亲自帮你实现。 ❤️';e.classList.add('show')}
+function showToast(s){const t=document.getElementById('toast');t.textContent=s;t.classList.add('show');clearTimeout(window.toastTimer);window.toastTimer=setTimeout(()=>t.classList.remove('show'),2300)}
+// Gentle snowfall
+const c=document.getElementById('snow'),ctx=c.getContext('2d');let flakes=[];
+function resize(){c.width=innerWidth*devicePixelRatio;c.height=innerHeight*devicePixelRatio;ctx.setTransform(devicePixelRatio,0,0,devicePixelRatio,0,0);flakes=Array.from({length:Math.min(150,Math.floor(innerWidth/3))},()=>({x:Math.random()*innerWidth,y:Math.random()*innerHeight,r:Math.random()*2.6+0.7,s:Math.random()*1.15+0.35,w:Math.random()*1.8,phase:Math.random()*6.28,glow:Math.random()}))}
+let tick=0;function snow(){tick+=.012;ctx.clearRect(0,0,innerWidth,innerHeight);flakes.forEach(f=>{const alpha=.38+.5*(.5+.5*Math.sin(tick*2+f.phase));ctx.beginPath();ctx.fillStyle=`rgba(255,247,224,${alpha})`;ctx.shadowBlur=f.glow?10:3;ctx.shadowColor='rgba(255,239,190,.8)';ctx.arc(f.x,f.y,f.r,0,Math.PI*2);ctx.fill();f.y+=f.s;f.x+=Math.sin(tick+f.phase)*f.w*.22;if(f.y>innerHeight+8){f.y=-8;f.x=Math.random()*innerWidth}});ctx.shadowBlur=0;requestAnimationFrame(snow)}
+addEventListener('resize',resize);resize();snow();
+
+// Finale: shimmering particles gather into a glowing Christmas tree under aurora.
+(()=>{
+ const canvas=document.getElementById('magicTree'); if(!canvas)return;
+ const g=canvas.getContext('2d'); let W=0,H=0,D=1,pts=[],stars=[];
+ const rand=(a,b)=>a+Math.random()*(b-a);
+ function build(){
+   const count=Math.min(1150,Math.max(520,Math.floor(W*1.15)));
+   pts=Array.from({length:count},(_,i)=>{
+     const y=rand(.08,.91), half=(.035+y*.31)*(W/390);
+     const x=rand(-half,half), spiral=(y*13*Math.PI)+rand(-.25,.25);
+     return {x,y,tx:.5*W+x*W,ty:y*H, sx:W/2+rand(-W*.46,W*.46),sy:rand(-H*.2,H*1.1),a:rand(0,Math.PI*2),r:rand(.55,1.8),phase:rand(0,6.28),gold:Math.random(),spiral};
+   });
+   stars=Array.from({length:95},()=>({x:rand(0,W),y:rand(0,H*.78),r:rand(.3,1.4),p:rand(0,6.28)}));
+ }
+ function size(){const b=canvas.getBoundingClientRect();D=Math.min(devicePixelRatio||1,2);W=b.width;H=b.height;canvas.width=W*D;canvas.height=H*D;g.setTransform(D,0,0,D,0,0);build()}
+ function draw(t){
+   g.clearRect(0,0,W,H);
+   // distant stars
+   stars.forEach(s=>{g.globalAlpha=.25+.55*(.5+.5*Math.sin(t*.001+s.p));g.fillStyle='#dcecff';g.beginPath();g.arc(s.x,s.y,s.r,0,Math.PI*2);g.fill()});
+   // flowing aurora ribbons
+   for(let k=0;k<4;k++){
+     g.beginPath();
+     for(let x=0;x<=W+8;x+=8){let y=H*(.16+k*.055)+Math.sin(x*.012+t*.00045+k)*H*.045+Math.sin(x*.027-t*.0003)*H*.018;if(x===0)g.moveTo(x,y);else g.lineTo(x,y)}
+     g.strokeStyle=['rgba(75,224,173,.11)','rgba(115,170,245,.10)','rgba(162,105,224,.09)','rgba(82,205,178,.08)'][k];g.lineWidth=14;g.shadowBlur=25;g.shadowColor='#6ce6c6';g.stroke();
+   }g.shadowBlur=0;
+   // mountain silhouettes
+   g.fillStyle='#101a2a';g.beginPath();g.moveTo(0,H*.78);
+   for(let x=0;x<=W+10;x+=10){let y=H*(.72+Math.sin(x*.009+1)*.055+Math.sin(x*.023)*.018);g.lineTo(x,y)}
+   g.lineTo(W,H);g.lineTo(0,H);g.fill();
+   g.fillStyle='#182338';g.beginPath();g.moveTo(0,H*.86);
+   for(let x=0;x<=W+10;x+=10){let y=H*(.81+Math.sin(x*.013+2)*.04+Math.sin(x*.031)*.012);g.lineTo(x,y)}
+   g.lineTo(W,H);g.lineTo(0,H);g.fill();
+   // glowing tree silhouette halo
+   const cx=W*.43, top=H*.075, base=H*.89, treeW=Math.min(W*.68,310);
+   const glow=g.createRadialGradient(cx,H*.52,4,cx,H*.52,treeW*.7);glow.addColorStop(0,'rgba(182,132,255,.13)');glow.addColorStop(1,'rgba(120,85,200,0)');g.fillStyle=glow;g.fillRect(0,0,W,H);
+   // particle assembly eases from scattered points into cone, with a gentle orbit
+   const progress=Math.min(1,t/4800), ease=1-Math.pow(1-progress,3);
+   pts.forEach((p,i)=>{
+     const x=p.sx+(p.tx-p.sx)*ease+Math.sin(t*.0012+p.phase)*1.8;
+     const y=p.sy+(p.ty-p.sy)*ease+Math.cos(t*.001+p.phase)*1.7;
+     const tw=.45+.55*(.5+.5*Math.sin(t*.003+p.phase));
+     g.globalAlpha=(.18+.82*ease)*tw;
+     g.fillStyle=p.gold>.53?'#ffe9b4':p.gold>.25?'#d8b5ff':'#e7f4ff';
+     g.shadowBlur=p.r*7;g.shadowColor=p.gold>.5?'#f7d38c':'#c7a5ff';
+     g.beginPath();g.arc(x,y,p.r*(.7+tw*.7),0,Math.PI*2);g.fill();
+   });
+   g.globalAlpha=1;g.shadowBlur=0;
+   // luminous spiral garland
+   g.beginPath();
+   for(let i=0;i<=260;i++){const f=i/260,y=top+f*(base-top),w=(f*.5+.025)*treeW*.5,x=cx+Math.sin(f*8*Math.PI+t*.00025)*w;if(i===0)g.moveTo(x,y);else g.lineTo(x,y)}
+   g.strokeStyle='rgba(250,215,160,.38)';g.lineWidth=1.2;g.shadowBlur=9;g.shadowColor='#f5c987';g.stroke();g.shadowBlur=0;
+   // star topper
+   const pulse=1+Math.sin(t*.003)*.13;g.save();g.translate(cx,top-7);g.scale(pulse,pulse);g.fillStyle='#fff1b8';g.shadowBlur=24;g.shadowColor='#ffe2a1';g.beginPath();for(let i=0;i<10;i++){const a=-Math.PI/2+i*Math.PI/5,r=i%2?5:12;const x=Math.cos(a)*r,y=Math.sin(a)*r;if(i===0)g.moveTo(x,y);else g.lineTo(x,y)}g.closePath();g.fill();g.restore();g.shadowBlur=0;
+   // tree foot glow
+   const foot=g.createRadialGradient(cx,base,1,cx,base,treeW*.43);foot.addColorStop(0,'rgba(206,167,255,.19)');foot.addColorStop(1,'rgba(206,167,255,0)');g.fillStyle=foot;g.fillRect(cx-treeW*.5,base-35,treeW,75);
+   requestAnimationFrame(draw);
+ }
+ size();addEventListener('resize',size);requestAnimationFrame(draw);
+})();
+
 </script>
 </body>
 </html>
